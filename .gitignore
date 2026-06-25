@@ -1,0 +1,83 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# STM32CubeIDE project files
+.cproject
+.project
+.settings/
+*.launch
+
+# STM32CubeMX backup files
+*.bak
+*.ioc.bak
+
+# Object files
+*.o
+*.d
+*.su
+
+# Dependency files
+*.dep
+
+# Eclipse IDE files
+.metadata/
+RemoteSystemsTempFiles/
+.recommenders/
+
+# IDE specific
+*.pydevproject
+*.prefs
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Log files
+*.log
+
+# Compiler output
+*.i
+*.s
+*.a
+
+# Linker script backup
+*.ld.bak
+
+# CubeMX generated backup
+Backup/
+
+# Windows specific
+$RECYCLE.BIN/
+
+# Linux specific
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# JLink files
+*.jlink
+JLinkLog.txt
+JLinkSettings.ini
+
+# OpenOCD files
+openocd.cfg.bak
